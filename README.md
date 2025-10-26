@@ -1,16 +1,25 @@
-## Hi there 👋
+# Привет! Я Max Chad 👋
 
-<!--
-**max-chad/max-chad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я разработчик, который любит создавать полезные продукты и делиться знаниями. В моём профиле вы найдёте проекты на стыке веб-разработки, автоматизации и анализа данных.
 
-Here are some ideas to get you started:
+## 🚀 Чем сейчас занимаюсь
+- Разрабатываю pet-проекты на Python и TypeScript
+- Изучаю лучшие практики архитектуры и тестирования
+- Пишу заметки и гайды по эффективной работе с инструментами разработчика
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Технологии и инструменты
+- Языки: Python, TypeScript, SQL
+- Фреймворки: FastAPI, React, Next.js
+- Инструменты: Docker, GitHub Actions, PostgreSQL, Redis
+
+## 📂 Избранные проекты
+- [Project Atlas](https://github.com/max-chad/project-atlas) — сервис аналитики данных с API и дашбордами
+- [TaskForge](https://github.com/max-chad/taskforge) — веб-приложение для совместного планирования задач
+- [Notebook Lab](https://github.com/max-chad/notebook-lab) — набор интерактивных ноутбуков для обучения
+
+## 🌐 Как связаться
+- GitHub: [@max-chad](https://github.com/max-chad)
+- LinkedIn: [linkedin.com/in/max-chad](https://www.linkedin.com/in/max-chad)
+- Email: hello@maxchad.dev
+
+Спасибо, что заглянули! Открыт к сотрудничеству и новым идеям.
