@@ -1,27 +1,31 @@
-# Максим
+# Hi, I'm Max
 
-Студент 3 курса РАНХиГС (Факультет финансов, «Менеджмент: цифровые продукты, аналитика и экосистемы»). Занимаюсь аналитикой данных и LLM-пайплайнами: собираю данные, проверяю гипотезы, довожу инструменты до рабочего состояния. В разработке активно использую LLM-агентов.
+I'm a third-year management student at the Faculty of Finance at RANEPA. I study digital products and analytics, and I'm especially interested in financial risk and how to evaluate AI systems.
 
-**Интересы:** финансовая и рисковая аналитика, AI-аналитика, оценка качества LLM-систем.
+Two questions keep coming up in my work. Can I trace a model's answer back to the source? And would I make the same decision after accounting for costs?
 
-## Стек
+## Selected projects
 
-- **Анализ данных:** Python (pandas), SQL, Excel, финансовое моделирование
-- **LLM:** пайплайны на облачных и локальных моделях (OpenAI-совместимые API, LM Studio), структурированный вывод, eval на ручной разметке, контроль стоимости
-- **Инженерия:** Git, Docker, pytest, PostgreSQL/TimescaleDB, Telegram-боты
+### [Wayfarer](https://github.com/max-chad/wayfarer) · Product analytics
 
-## Проекты
+In a simulated travel marketplace, hotel listings generated about **9× as many actions per view** as listings with on-site reservations. Yet the two earned almost the same fees per 100 views. I built this university prototype to explore how clicks, bookings and commissions fit together.
 
-| Проект | Что это |
-|---|---|
-| [pain_finder](https://github.com/max-chad/pain_finder) | LLM-конвейер поиска и скоринга рыночных сигналов: классификация в строгий JSON, проверка цитат-доказательств, кластеризация эмбеддингами, дневной бюджет на LLM, eval-харнесс |
-| [wayfarer](https://github.com/max-chad/wayfarer) | Прототип travel-сервиса с ИИ-функциями и моделью монетизации: дашборд выручки (MRR, churn, воронка click → booking, затраты на ИИ против выручки) |
-| Исследование событийных рынков | Фреймворк проверки торговых гипотез: EV после комиссий, нижняя доверительная граница по paper-сделкам, kill-критерии. Итог: устойчивого преимущества нет, проект закрыт до вложения денег |
-| Финансовая модель импортного бизнеса | Unit-экономика для семейной компании: landed cost, сравнение налоговых режимов, безубыточная цена, потолок CAC, чувствительность к курсу |
-| Платформа анализа текстов | Пакетный анализ транскриптов и переписок: темы, тональность, граф понятий, HTML-отчёты |
+[Compare 32 weekend itineraries](https://github.com/max-chad/wayfarer/blob/main/data/generated/weekends.md) · [See the revenue breakdown](https://github.com/max-chad/wayfarer#reading-the-revenue-dashboard)
 
-Код последних трёх проектов закрыт: в них коммерческие данные или идёт доработка. Подробности — по запросу.
+### [Pain Finder](https://github.com/max-chad/pain_finder) · LLM evaluation
 
-## Контакты
+This prototype groups recurring problems people describe on Reddit, Hacker News and review sites. It checks each supporting quote against the original text and limits the score when the evidence is missing. I can [rerun the evaluation](https://github.com/max-chad/pain_finder/blob/main/eval/run_eval.py) on saved predictions without paying for another model call.
 
-Контакты — в резюме.
+### [AI Screener](https://github.com/max-chad/ai-screener) · Risk analysis
+
+I tested whether pricing discrepancies in prediction markets survived trading costs. The first 10 paper trades lost an average of **$0.04 per trade**. No candidate passed the final review, so I [closed the study](https://github.com/max-chad/ai-screener/blob/main/docs/closeout-report-2026-05-19.md) before risking any capital.
+
+### [Creator Filter](https://github.com/max-chad/creator-filter) · Offline text analysis
+
+A small Java library that flags promotional language in English and Russian posts and captions. It explains each match so the reader can decide what to skip. The core runs offline.
+
+## Beyond the repos
+
+For a family business, I built a financial model to see how exchange rates, shipping costs and taxes affect the break-even price of imported equipment. The underlying figures are private.
+
+I work with Python, pandas, Excel, PostgreSQL, Docker and pytest. I use AI coding agents during development and work with both local and hosted language models.
